@@ -1,0 +1,9 @@
+/build*/
+*.exe
+*.dll
+*.o
+highscores.txt
+pong_leaderboard.txt
+.vscode/
+.idea/
+.DS_Store
